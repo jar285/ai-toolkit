@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "tool_version": "0.1.0",
+  "project": "apple-intelligence",
+  "query": "Apple on-device AI model 3B parameters quantization performance",
+  "run_timestamp": "2026-02-07T01:12:12.566376Z",
+  "depth": 4,
+  "recency_days": 60,
+  "item_count": 4,
+  "status": "complete"
+}

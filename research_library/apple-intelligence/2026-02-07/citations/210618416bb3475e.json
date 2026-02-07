@@ -1,0 +1,15 @@
+{
+  "citation_id": "4f79bc554c37",
+  "item_id": "210618416bb3475e",
+  "title": "Apple's On Device Foundation Models LLM is 3B quantized to 2 bits : r/LocalLLaMA - Reddit",
+  "url": "https://www.reddit.com/r/LocalLLaMA/comments/1l7l39m/apples_on_device_foundation_models_llm_is_3b/",
+  "anchors": [
+    {
+      "anchor_id": "3784e3441943",
+      "text": "Jun 10, 2025 · The on-device model we just used is a large language model with 3 billion parameters, each quantized to 2 bits. Discussing Apple's Deployment of a 3 Billion Parameter AI Model on the iPhone 15 Pro - How Do They Do It? Apple Intelligence On Device LLM Details More results from www.redd",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:12:09.715831Z"
+}

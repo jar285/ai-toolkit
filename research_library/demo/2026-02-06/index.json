@@ -1,0 +1,44 @@
+[
+  {
+    "item_id": "demo_item_001",
+    "title": "Python 3.13 What's New — Official Documentation",
+    "url": "https://docs.python.org/3.13/whatsnew/3.13.html",
+    "source_type": "documentation",
+    "retrieval_timestamp": "2026-02-06T12:00:00+00:00",
+    "summary": "Python 3.13 introduces a new interactive interpreter based on PyPy, experimental support for free-threaded CPython (PEP 703), and a preliminary JIT compiler. Key improvements include better error messages, deprecation of many legacy modules, and performance optimizations.",
+    "confidence": 0.95,
+    "tags": ["python", "3.13", "new-features", "cpython"],
+    "freshness": "fresh",
+    "content_hash": "a1b2c3d4e5f60001",
+    "project": "demo",
+    "query": "Python 3.13 new features"
+  },
+  {
+    "item_id": "demo_item_002",
+    "title": "Free-Threaded Python — PEP 703 Implementation Status",
+    "url": "https://peps.python.org/pep-0703/",
+    "source_type": "documentation",
+    "retrieval_timestamp": "2026-02-06T12:01:00+00:00",
+    "summary": "PEP 703 proposes making the Global Interpreter Lock (GIL) optional in CPython. The experimental free-threaded build allows true multi-threaded parallelism. As of Python 3.13, this is available as an opt-in build flag. Performance benefits are significant for CPU-bound multi-threaded workloads.",
+    "confidence": 0.92,
+    "tags": ["python", "gil", "free-threaded", "pep-703", "concurrency"],
+    "freshness": "fresh",
+    "content_hash": "a1b2c3d4e5f60002",
+    "project": "demo",
+    "query": "Python 3.13 new features"
+  },
+  {
+    "item_id": "demo_item_003",
+    "title": "Python JIT Compiler — Experimental Copy-and-Patch JIT",
+    "url": "https://docs.python.org/3.13/whatsnew/3.13.html#a-preliminary-jit-compiler",
+    "source_type": "documentation",
+    "retrieval_timestamp": "2026-02-06T12:02:00+00:00",
+    "summary": "Python 3.13 includes an experimental JIT compiler using a copy-and-patch technique. It targets the new Tier 2 IR introduced in 3.12 and aims to provide measurable speedups for long-running Python programs. Enabled via --enable-experimental-jit at build time.",
+    "confidence": 0.88,
+    "tags": ["python", "jit", "performance", "compiler"],
+    "freshness": "fresh",
+    "content_hash": "a1b2c3d4e5f60003",
+    "project": "demo",
+    "query": "Python 3.13 new features"
+  }
+]

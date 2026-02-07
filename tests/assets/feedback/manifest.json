@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Curated multimodal test dataset for feedback module validation",
+  "created": "2026-02-06",
+  "governance": {
+    "policy": "Only openly accessible, reusable examples",
+    "sensitive_data": false,
+    "deduplication": "Manual review by category and difficulty"
+  },
+  "categories": {
+    "ui_screenshots": {
+      "description": "UI screenshots for design evaluation testing",
+      "samples": [
+        {
+          "filename": "good_dashboard.html",
+          "category": "ui_screenshots",
+          "difficulty": "easy",
+          "label": "Well-designed dashboard with clear hierarchy",
+          "source_url": "https://example.com/design-samples/dashboard",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Synthetic sample for testing — good design baseline"
+        },
+        {
+          "filename": "bad_contrast.html",
+          "category": "ui_screenshots",
+          "difficulty": "medium",
+          "label": "Poor contrast and accessibility issues",
+          "source_url": "https://example.com/design-samples/low-contrast",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Synthetic sample for testing — known accessibility failures"
+        }
+      ]
+    },
+    "documents": {
+      "description": "Document and report samples for evaluation testing",
+      "samples": [
+        {
+          "filename": "good_report.md",
+          "category": "documents",
+          "difficulty": "easy",
+          "label": "Well-structured markdown report",
+          "source_url": "https://example.com/doc-samples/report",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Synthetic test document with proper headings and citations"
+        },
+        {
+          "filename": "incomplete_report.md",
+          "category": "documents",
+          "difficulty": "hard",
+          "label": "Report with missing sections and broken references",
+          "source_url": "https://example.com/doc-samples/incomplete",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Synthetic sample with deliberate quality issues"
+        }
+      ]
+    },
+    "charts": {
+      "description": "Charts and infographics for visual evaluation",
+      "samples": [
+        {
+          "filename": "clear_chart.svg",
+          "category": "charts",
+          "difficulty": "easy",
+          "label": "Clear bar chart with labels and legend",
+          "source_url": "https://example.com/chart-samples/bar",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Minimal SVG chart for testing chart evaluation rubric"
+        }
+      ]
+    },
+    "mixed_quality": {
+      "description": "Mixed-quality artifacts for robustness testing",
+      "samples": [
+        {
+          "filename": "empty_file.txt",
+          "category": "mixed_quality",
+          "difficulty": "easy",
+          "label": "Empty file — edge case",
+          "source_url": "synthetic",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Tests fallback handling of empty/near-empty artifacts"
+        },
+        {
+          "filename": "large_code.py",
+          "category": "mixed_quality",
+          "difficulty": "medium",
+          "label": "Python file with mixed quality code",
+          "source_url": "synthetic",
+          "retrieval_date": "2026-02-06",
+          "usage_notes": "Tests code evaluation rubric with real-ish code"
+        }
+      ]
+    }
+  }
+}

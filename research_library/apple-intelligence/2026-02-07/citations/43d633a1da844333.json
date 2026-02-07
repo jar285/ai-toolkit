@@ -1,0 +1,15 @@
+{
+  "citation_id": "2060a8412986",
+  "item_id": "43d633a1da844333",
+  "title": "Understanding Apple's On-Device and Server Foundation Models release",
+  "url": "https://blog.trailofbits.com/2024/06/14/understanding-apples-on-device-and-server-foundations-model-release/",
+  "anchors": [
+    {
+      "anchor_id": "938ad6f67c62",
+      "text": "Jun 14, 2024 · The ~3B parameter on-device model used for language tasks like summarization and Writing Tools. The large Server model is used for language ...",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:12:09.521927Z"
+}

@@ -1,0 +1,15 @@
+{
+  "citation_id": "a6e2169e681a",
+  "item_id": "3afc8b1f6ea64039",
+  "title": "Findings from Apple's new FoundationModel API and local LLM : r/LocalLLaMA - Reddit",
+  "url": "https://www.reddit.com/r/LocalLLaMA/comments/1lak9yb/findings_from_apples_new_foundationmodel_api_and/",
+  "anchors": [
+    {
+      "anchor_id": "312b2e4bb2b5",
+      "text": "Jun 13, 2025 · Everything runs on ANE. I believe the model is using Core ML, like all the other built-in models. It makes sense, because the ANE is super ...",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:11:45.189351Z"
+}

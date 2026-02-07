@@ -1,0 +1,562 @@
+[
+  {
+    "item_id": "2b6872cf81ee4e88",
+    "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+    "url": "https://www.researchgate.net/publication/393852484_Apple_Intelligence_Foundation_Language_Models_Tech_Report_2025",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:17.243999+00:00",
+    "summary": "As of July 17, 2025, Apple's on-device foundation language model demonstrates superior performance on large language modeling and machine translation benchmarks compared to state-of-the-art models, while also requiring lower computational resources.",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "intelligence",
+      "on-device",
+      "foundation",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "18f7a1a541365aa1",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence on-device foundation language model 2025"
+  },
+  {
+    "item_id": "956c0bf95b154743",
+    "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+    "url": "https://fredhohman.com/papers/afm-2025",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:15.805856+00:00",
+    "summary": "The \"Apple Intelligence Foundation Language Models: Tech Report 2025\" introduces two advanced multilingual, multimodal foundation language models designed for Apple devices. The first model is a 3 billion parameter on-device version optimized for Apple silicon, utilizing innovations like KV-cache sh",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "intelligence",
+      "on-device",
+      "foundation",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "63e4f4f6119280e3",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence on-device foundation language model 2025"
+  },
+  {
+    "item_id": "25777ca5858f4695",
+    "title": "Apple 2025 AI Breakthrough: On-Device Multilingual Intelligence",
+    "url": "https://futureteknow.com/apple-2025-ai-on-device-multilingual-intelligence/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:16.117380+00:00",
+    "summary": "Apple has released its Apple Intelligence Foundation Language Models Tech Report 2025, presenting a new generation of foundation language models that transform AI functionality on-device and in the cloud.",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "intelligence",
+      "on-device",
+      "foundation",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "35ae45a9dffc7430",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence on-device foundation language model 2025"
+  },
+  {
+    "item_id": "e061ce9068814c46",
+    "title": "Tech Report 2025: Apple Intelligence Foundation Language ...",
+    "url": "https://theaimag.net/tech-report-2025-apple-intelligence-foundation-language-models/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:14.450366+00:00",
+    "summary": "In 2025, Apple introduced two groundbreaking multilingual, multimodal foundation language models as part of its Apple Intelligence initiative. These models aim to enhance user experience across Apple's diverse range of devices and services. The report emphasizes Apple's commitment to advancing techn",
+    "confidence": 0.5,
+    "tags": [
+      "apple",
+      "intelligence",
+      "on-device",
+      "foundation",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "cf56cf30b81086ff",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence on-device foundation language model 2025"
+  },
+  {
+    "item_id": "f79fa0a9978142fa",
+    "title": "Security research on Private Cloud Compute - Apple Security",
+    "url": "https://security.apple.com/blog/pcc-security-research/",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:11:24.048845+00:00",
+    "summary": "Apple's Private Cloud Compute (PCC) architecture aims to handle computationally intensive requests for Apple Intelligence while enhancing privacy and security by integrating its device security model into the cloud. To foster public trust, Apple is providing researchers with access to a comprehensiv",
+    "confidence": 0.9,
+    "tags": [
+      "apple",
+      "private",
+      "cloud",
+      "compute",
+      "architecture"
+    ],
+    "freshness": "fresh",
+    "content_hash": "6344ae906eed5513",
+    "project": "apple-intelligence",
+    "query": "Apple private cloud compute architecture PCC 2025"
+  },
+  {
+    "item_id": "c21695eb1edf4ade",
+    "title": "Apple opens Private Cloud Compute to public scrutiny \u2022 The",
+    "url": "https://www.theregister.com/2024/10/25/apple_private_cloud_compute/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:24.069777+00:00",
+    "summary": "Apple has opened its Private Cloud Compute (PCC) architecture to public scrutiny, allowing users to test its privacy features. This initiative is part of Apple's broader strategy to enhance transparency and security in cloud computing. Additionally, Apple has updated its bug bounty program, now offe",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "private",
+      "cloud",
+      "compute",
+      "architecture"
+    ],
+    "freshness": "fresh",
+    "content_hash": "97bf8659d6f90e3c",
+    "project": "apple-intelligence",
+    "query": "Apple private cloud compute architecture PCC 2025"
+  },
+  {
+    "item_id": "cae438e745174ec2",
+    "title": "Michael Tsai - Blog - Private Cloud Compute",
+    "url": "https://mjtsai.com/blog/2024/06/14/private-cloud-compute/",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:11:25.244835+00:00",
+    "summary": "Apple's Private Cloud Compute (PCC) is a new cloud intelligence system designed for private AI processing, ensuring that user data remains inaccessible to anyone but the user, including Apple. Built on custom Apple silicon and a hardened operating system, PCC utilizes security technologies like Secu",
+    "confidence": 0.7,
+    "tags": [
+      "apple",
+      "private",
+      "cloud",
+      "compute",
+      "architecture"
+    ],
+    "freshness": "fresh",
+    "content_hash": "06395a5cfdd0bb34",
+    "project": "apple-intelligence",
+    "query": "Apple private cloud compute architecture PCC 2025"
+  },
+  {
+    "item_id": "14c29923576e44c6",
+    "title": "Apple creates Private Cloud Compute VM to let researchers find",
+    "url": "https://www.bleepingcomputer.com/news/apple/apple-creates-private-cloud-compute-vm-to-let-researchers-find-bugs/",
+    "source_type": "news",
+    "retrieval_timestamp": "2026-02-07T01:11:23.898730+00:00",
+    "summary": "Apple has developed a Virtual Research Environment (VRE) to enhance the security of its Private Cloud Compute (PCC) architecture. This initiative allows public access for researchers to test the security features of the PCC system. Additionally, Apple has released the source code for several key com",
+    "confidence": 0.7,
+    "tags": [
+      "apple",
+      "private",
+      "cloud",
+      "compute",
+      "architecture"
+    ],
+    "freshness": "fresh",
+    "content_hash": "84af28a309c83c64",
+    "project": "apple-intelligence",
+    "query": "Apple private cloud compute architecture PCC 2025"
+  },
+  {
+    "item_id": "b4d24e24d44f4b8b",
+    "title": "macOS 26 Tahoe Unveiled: A Deep Dive into the Future of Your Mac Experience",
+    "url": "https://eshop.macsales.com/blog/97485-macos-26-tahoe-unveiled-a-deep-dive-into-the-future-of-your-mac-experience/?srsltid=AfmBOopn7Q1pUyBZuCIOGK68cRmupb7mgv33x7alnj05fnSAOUGQRH63",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:11:35.395334+00:00",
+    "summary": "The text discusses the unveiling of macOS 26 Tahoe during Apple's WWDC 2025 keynote. Key highlights include a new design, enhanced Apple Intelligence features, and improved Continuity capabilities. The article aims to explore the implications of these updates for Mac users. It was published on June ",
+    "confidence": 0.6,
+    "tags": [
+      "macos",
+      "tahoe",
+      "apple",
+      "intelligence",
+      "features"
+    ],
+    "freshness": "fresh",
+    "content_hash": "78c209ed9022601c",
+    "project": "apple-intelligence",
+    "query": "macOS Tahoe Apple Intelligence features developer API"
+  },
+  {
+    "item_id": "f25b34cc835b4626",
+    "title": "macOS Tahoe | Liquid Glass, Spotlight, Continuity - AppleInsider",
+    "url": "https://appleinsider.com/inside/macos-tahoe",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:36.099189+00:00",
+    "summary": "Apple is set to enhance its AI ecosystem with the upcoming spring update, macOS Tahoe 26.4, which will include new features and a developer API for Apple Intelligence.",
+    "confidence": 0.6,
+    "tags": [
+      "macos",
+      "tahoe",
+      "apple",
+      "intelligence",
+      "features"
+    ],
+    "freshness": "fresh",
+    "content_hash": "2c5022e4ee19595b",
+    "project": "apple-intelligence",
+    "query": "macOS Tahoe Apple Intelligence features developer API"
+  },
+  {
+    "item_id": "c7c9ffdb39914221",
+    "title": "MacOS 26, Tahoe, Apple Intelligence, Repeated Responses | by richard moult - Medium",
+    "url": "https://medium.com/@richardmoult75/macos-26-tahoe-apple-intelligence-repeated-responses-e0099995f3eb",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:11:36.318634+00:00",
+    "summary": "On June 15, 2025, macOS 26, named Tahoe, was released, featuring Apple Intelligence. The blog focuses on the developer API for managing repeating responses within this new system.",
+    "confidence": 0.4,
+    "tags": [
+      "macos",
+      "tahoe",
+      "apple",
+      "intelligence",
+      "features"
+    ],
+    "freshness": "fresh",
+    "content_hash": "59d6bd195b6c41cf",
+    "project": "apple-intelligence",
+    "query": "macOS Tahoe Apple Intelligence features developer API"
+  },
+  {
+    "item_id": "756e0b614cfe41ef",
+    "title": "Speculating on Apple Intelligence for Creative and Productivity Work in macOS : r/ATPfm",
+    "url": "https://www.reddit.com/r/ATPfm/comments/1q9g5cl/speculating_on_apple_intelligence_for_creative/",
+    "source_type": "forum_post",
+    "retrieval_timestamp": "2026-02-07T01:11:36.257680+00:00",
+    "summary": "On January 10, 2026, it was suggested that an AI-based chat feature for querying email inboxes would be beneficial, alongside expected functionalities like summarization and draft generation.",
+    "confidence": 0.4,
+    "tags": [
+      "macos",
+      "tahoe",
+      "apple",
+      "intelligence",
+      "features"
+    ],
+    "freshness": "fresh",
+    "content_hash": "7b02f86ffa675aaa",
+    "project": "apple-intelligence",
+    "query": "macOS Tahoe Apple Intelligence features developer API"
+  },
+  {
+    "item_id": "79984284cf5d4bd1",
+    "title": "Deploy machine learning and AI models on-device with Core ML - WWDC24 - Videos",
+    "url": "https://developer.apple.com/la/videos/play/wwdc2024/10161/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:43.412673+00:00",
+    "summary": "The text is a webpage from Apple Inc. regarding the deployment of machine learning and AI models on-device using Core ML, presented at WWDC 2024. It emphasizes optimizing speed and memory performance during the conversion and execution of these models. The page includes various metadata for SEO and ",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "core",
+      "ml",
+      "on-device",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "733893c8cba81150",
+    "project": "apple-intelligence",
+    "query": "Apple Core ML on-device language model inference optimization"
+  },
+  {
+    "item_id": "ed05b51fcf5f42b4",
+    "title": "Native LLM and MLLM Inference at Scale on Apple Silicon - arXiv",
+    "url": "https://arxiv.org/html/2601.19139v1",
+    "source_type": "academic_paper",
+    "retrieval_timestamp": "2026-02-07T01:11:44.792091+00:00",
+    "summary": "The document discusses the optimization of on-device language model inference using Apple Core ML, specifically focusing on native large language model (LLM) and multimodal LLM (MLLM) inference on Apple Silicon. Key topics include:\n\n1. **Background**: It covers the architecture of Apple Silicon, the",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "core",
+      "ml",
+      "on-device",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "aeba45f1e3520551",
+    "project": "apple-intelligence",
+    "query": "Apple Core ML on-device language model inference optimization"
+  },
+  {
+    "item_id": "3afc8b1f6ea64039",
+    "title": "Findings from Apple's new FoundationModel API and local LLM : r/LocalLLaMA - Reddit",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1lak9yb/findings_from_apples_new_foundationmodel_api_and/",
+    "source_type": "forum_post",
+    "retrieval_timestamp": "2026-02-07T01:11:45.189351+00:00",
+    "summary": "The text discusses the optimization of on-device language model inference using Apple Core ML, specifically highlighting that everything operates on the Apple Neural Engine (ANE). It suggests that the model likely utilizes Core ML, aligning with other built-in models, and emphasizes the efficiency o",
+    "confidence": 0.5,
+    "tags": [
+      "apple",
+      "core",
+      "ml",
+      "on-device",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "c3ea55ab022fb0f5",
+    "project": "apple-intelligence",
+    "query": "Apple Core ML on-device language model inference optimization"
+  },
+  {
+    "item_id": "a7b36d4d90f44cfc",
+    "title": "Introducing Apple's On-Device and Server Foundation Models",
+    "url": "https://machinelearning.apple.com/research/introducing-apple-foundation-models",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:42.584052+00:00",
+    "summary": "At the 2024 Worldwide Developers Conference, Apple introduced Apple Intelligence, a personal intelligence system integrated into iOS 18. This system leverages on-device and server foundation models to optimize language model inference using Apple Core ML. The focus is on enhancing performance and ef",
+    "confidence": 0.0,
+    "tags": [
+      "apple",
+      "core",
+      "ml",
+      "on-device",
+      "language"
+    ],
+    "freshness": "fresh",
+    "content_hash": "91fc2ae5e48d47ed",
+    "project": "apple-intelligence",
+    "query": "Apple Core ML on-device language model inference optimization"
+  },
+  {
+    "item_id": "a467e836bacf40da",
+    "title": "Apple to rebuild Siri with LLM - techwireasia.com",
+    "url": "https://techwireasia.com/2025/05/apple-rebuilds-siri-with-llm/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:54.187221+00:00",
+    "summary": "Apple is revamping Siri using LLM technology to create a more natural assistant. The update is postponed to iOS 19, set for Fall 2025, due to technical, leadership, and regulatory challenges.",
+    "confidence": 0.7,
+    "tags": [
+      "apple",
+      "intelligence",
+      "siri",
+      "integration",
+      "local"
+    ],
+    "freshness": "fresh",
+    "content_hash": "a03e5d2fa976fe79",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence Siri integration local LLM natural language"
+  },
+  {
+    "item_id": "2cca413b7cd845a7",
+    "title": "iOS 19 LLM Siri Upgrade Revolutionizes AI Interactions ...",
+    "url": "https://applemagazine.com/ios-19-llm-siri-upgrade-revolutionizes-ai/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:50.546336+00:00",
+    "summary": "The article titled \"iOS 19 LLM Siri Upgrade Revolutionizes AI Interactions\" discusses the advancements in Apple's Siri following the release of iOS 19. Siri, a leading virtual assistant, has faced growing competition as user expectations and AI capabilities have evolved. The iOS 19 upgrade integrate",
+    "confidence": 0.7,
+    "tags": [
+      "apple",
+      "intelligence",
+      "siri",
+      "integration",
+      "local"
+    ],
+    "freshness": "fresh",
+    "content_hash": "48c1f3c4897863ac",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence Siri integration local LLM natural language"
+  },
+  {
+    "item_id": "38665ab07bf24e80",
+    "title": "Apple's Siri: Reinventing the AI Wheel with LLM Power!",
+    "url": "https://opentools.ai/news/apples-siri-reinventing-the-ai-wheel-with-llm-power",
+    "source_type": "news",
+    "retrieval_timestamp": "2026-02-07T01:11:51.004445+00:00",
+    "summary": "Apple is revitalizing Siri by integrating a large language model (LLM) developed by its Swiss team, marking a significant shift in its approach to artificial intelligence and voice assistants. The new Siri is designed to be more conversational and analytical, part of a broader AI initiative followin",
+    "confidence": 0.7,
+    "tags": [
+      "apple",
+      "intelligence",
+      "siri",
+      "integration",
+      "local"
+    ],
+    "freshness": "fresh",
+    "content_hash": "179cb27375a40e30",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence Siri integration local LLM natural language"
+  },
+  {
+    "item_id": "e31c7ec63312466a",
+    "title": "Apple is working on an advanced AI-powered Siri to rival ...",
+    "url": "https://neuronad.com/ai-news/future/apple-is-working-on-an-advanced-ai-powered-siri-to-rival-chatgpt-and-google-gemini/",
+    "source_type": "news",
+    "retrieval_timestamp": "2026-02-07T01:11:50.383981+00:00",
+    "summary": "Apple is developing an advanced AI-powered version of Siri, referred to as \"LLM Siri,\" which aims to enhance its capabilities to compete with AI chatbots like ChatGPT and Google Gemini. This new iteration will utilize large language models (LLMs) to create a more conversational and effective digital",
+    "confidence": 0.6,
+    "tags": [
+      "apple",
+      "intelligence",
+      "siri",
+      "integration",
+      "local"
+    ],
+    "freshness": "fresh",
+    "content_hash": "3cfa6bfdb3fc7473",
+    "project": "apple-intelligence",
+    "query": "Apple Intelligence Siri integration local LLM natural language"
+  },
+  {
+    "item_id": "63f876abb6b04808",
+    "title": "Meet the Foundation Models framework - WWDC25 - Videos - Apple Developer",
+    "url": "https://developer.apple.com/videos/play/wwdc2025/286/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:59.650004+00:00",
+    "summary": "The text is a structured HTML document for the Apple Developer website, specifically focusing on the \"Foundation Models framework\" presented during WWDC 2025. It includes metadata, links to stylesheets and scripts, and a video overview of the framework, which highlights the on-device large language ",
+    "confidence": 0.9,
+    "tags": [
+      "apple",
+      "foundation",
+      "models",
+      "framework",
+      "swift"
+    ],
+    "freshness": "fresh",
+    "content_hash": "7d09233ad7718d0d",
+    "project": "apple-intelligence",
+    "query": "Apple Foundation Models framework Swift developer guide 2025"
+  },
+  {
+    "item_id": "daf4bb0d56fa4526",
+    "title": "Deep dive into the Foundation Models framework - WWDC25 - Videos - Apple Developer",
+    "url": "https://developer.apple.com/videos/play/wwdc2025/301/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:11:59.814966+00:00",
+    "summary": "The text is an HTML document for the Apple Developer website, specifically detailing a video titled \"Deep dive into the Foundation Models framework\" presented at WWDC 2025. The video aims to educate developers on the Foundation Models framework, including aspects like guided generation, guides, rege",
+    "confidence": 0.9,
+    "tags": [
+      "apple",
+      "foundation",
+      "models",
+      "framework",
+      "swift"
+    ],
+    "freshness": "fresh",
+    "content_hash": "5c9bd6c0feb84b2c",
+    "project": "apple-intelligence",
+    "query": "Apple Foundation Models framework Swift developer guide 2025"
+  },
+  {
+    "item_id": "bd5766d9041047ee",
+    "title": "Article: The Ultimate Guide to the Foundation Models Framework : r/swift - Reddit",
+    "url": "https://www.reddit.com/r/swift/comments/1lf1br2/article_the_ultimate_guide_to_the_foundation/",
+    "source_type": "forum_post",
+    "retrieval_timestamp": "2026-02-07T01:12:01.582700+00:00",
+    "summary": "The Apple Foundation Models framework includes the Swift Assist tool, designed with a focus on privacy and security, ensuring that user code is not stored on the server. It is updated to be compatible with Apple's latest SDKs.",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "foundation",
+      "models",
+      "framework",
+      "swift"
+    ],
+    "freshness": "fresh",
+    "content_hash": "d773d7c5e5d25d7e",
+    "project": "apple-intelligence",
+    "query": "Apple Foundation Models framework Swift developer guide 2025"
+  },
+  {
+    "item_id": "9c9bf5c44d3a4655",
+    "title": "The Ultimate Guide To The Foundation Models Framework - AzamSharp",
+    "url": "https://azamsharp.com/2025/06/18/the-ultimate-guide-to-the-foundation-models-framework.html",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:12:01.763122+00:00",
+    "summary": "At WWDC 2025, Apple introduced the Foundation Models framework, an on-device Large Language Model (LLM) that empowers developers to leverage generative AI capabilities directly on Apple devices. This framework facilitates natural language understanding, content generation, and summarization while en",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "foundation",
+      "models",
+      "framework",
+      "swift"
+    ],
+    "freshness": "fresh",
+    "content_hash": "81f3f8547d7e2e7c",
+    "project": "apple-intelligence",
+    "query": "Apple Foundation Models framework Swift developer guide 2025"
+  },
+  {
+    "item_id": "87a96af75a434083",
+    "title": "On-Device LLMs: State of the Union, 2026 - Vikas Chandra",
+    "url": "https://v-chandra.github.io/on-device-llms/",
+    "source_type": "web_article",
+    "retrieval_timestamp": "2026-02-07T01:12:12.562418+00:00",
+    "summary": "The article \"On-Device LLMs: State of the Union, 2026\" by Vikas Chandra and Raghuraman Krishnamoorthi discusses the evolution and current state of on-device language models (LLMs). Three years ago, running LLMs on mobile devices was limited to basic demos, but now billion-parameter models operate in",
+    "confidence": 0.9,
+    "tags": [
+      "apple",
+      "on-device",
+      "ai",
+      "model",
+      "3b"
+    ],
+    "freshness": "fresh",
+    "content_hash": "212c4c1035d199c8",
+    "project": "apple-intelligence",
+    "query": "Apple on-device AI model 3B parameters quantization performance"
+  },
+  {
+    "item_id": "43d633a1da844333",
+    "title": "Understanding Apple's On-Device and Server Foundation Models release",
+    "url": "https://blog.trailofbits.com/2024/06/14/understanding-apples-on-device-and-server-foundations-model-release/",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:12:09.521927+00:00",
+    "summary": "At Apple's WWDC, the company unveiled its AI strategy, highlighting two key releases: Apple's Private Cloud Compute and On-Device and Server Foundation Models. This summary focuses on the latter, detailing Apple's approach to AI without reliance on NVIDIA hardware or CUDA APIs, utilizing its own AXL",
+    "confidence": 0.8,
+    "tags": [
+      "apple",
+      "on-device",
+      "ai",
+      "model",
+      "3b"
+    ],
+    "freshness": "fresh",
+    "content_hash": "a37c4939f2b432c1",
+    "project": "apple-intelligence",
+    "query": "Apple on-device AI model 3B parameters quantization performance"
+  },
+  {
+    "item_id": "210618416bb3475e",
+    "title": "Apple's On Device Foundation Models LLM is 3B quantized to 2 bits : r/LocalLLaMA - Reddit",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1l7l39m/apples_on_device_foundation_models_llm_is_3b/",
+    "source_type": "forum_post",
+    "retrieval_timestamp": "2026-02-07T01:12:09.715831+00:00",
+    "summary": "On June 10, 2025, it was reported that Apple deployed a large language model with 3 billion parameters on the iPhone 15 Pro, with each parameter quantized to 2 bits. This highlights Apple's advancements in on-device AI technology.",
+    "confidence": 0.4,
+    "tags": [
+      "apple",
+      "on-device",
+      "ai",
+      "model",
+      "3b"
+    ],
+    "freshness": "fresh",
+    "content_hash": "80107d927f5305dd",
+    "project": "apple-intelligence",
+    "query": "Apple on-device AI model 3B parameters quantization performance"
+  },
+  {
+    "item_id": "2858889b0e834066",
+    "title": "Apple WWDC24 3-minute summary, is this what happens with the 3B model? - Allganize",
+    "url": "https://www.allganize.ai/en/blog/apple-wwdc24-3-minute-summary-is-this-what-happens-with-the-3b-model",
+    "source_type": "blog_post",
+    "retrieval_timestamp": "2026-02-07T01:12:06.866744+00:00",
+    "summary": "At WWDC24, Apple highlighted its advancements in on-device AI, particularly focusing on a new AI model with 3 billion parameters. The event showcased how this model's quantization performance could enhance user experience and device intelligence. Key takeaways included the implications of the 3B mod",
+    "confidence": 0.3,
+    "tags": [
+      "apple",
+      "on-device",
+      "ai",
+      "model",
+      "3b"
+    ],
+    "freshness": "fresh",
+    "content_hash": "47918025e24e8f9c",
+    "project": "apple-intelligence",
+    "query": "Apple on-device AI model 3B parameters quantization performance"
+  }
+]

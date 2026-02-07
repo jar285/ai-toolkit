@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#fff"/>
+  <text x="200" y="30" text-anchor="middle" font-size="16" font-weight="bold">Monthly Revenue ($k)</text>
+  <!-- Bars -->
+  <rect x="50" y="200" width="40" height="60" fill="#4285f4"/>
+  <rect x="110" y="170" width="40" height="90" fill="#4285f4"/>
+  <rect x="170" y="140" width="40" height="120" fill="#4285f4"/>
+  <rect x="230" y="100" width="40" height="160" fill="#34a853"/>
+  <rect x="290" y="80" width="40" height="180" fill="#34a853"/>
+  <!-- Labels -->
+  <text x="70" y="280" text-anchor="middle" font-size="12">Jan</text>
+  <text x="130" y="280" text-anchor="middle" font-size="12">Feb</text>
+  <text x="190" y="280" text-anchor="middle" font-size="12">Mar</text>
+  <text x="250" y="280" text-anchor="middle" font-size="12">Apr</text>
+  <text x="310" y="280" text-anchor="middle" font-size="12">May</text>
+  <!-- Y-axis labels -->
+  <text x="30" y="265" text-anchor="end" font-size="10">$0</text>
+  <text x="30" y="205" text-anchor="end" font-size="10">$60</text>
+  <text x="30" y="145" text-anchor="end" font-size="10">$120</text>
+  <text x="30" y="85" text-anchor="end" font-size="10">$180</text>
+  <!-- Legend -->
+  <rect x="140" y="290" width="10" height="10" fill="#4285f4"/>
+  <text x="155" y="299" font-size="10">Projected</text>
+  <rect x="220" y="290" width="10" height="10" fill="#34a853"/>
+  <text x="235" y="299" font-size="10">Actual</text>
+</svg>

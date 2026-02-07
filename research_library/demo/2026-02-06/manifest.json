@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "tool_version": "0.1.0",
+  "project": "demo",
+  "query": "Python 3.13 new features",
+  "run_timestamp": "2026-02-06T12:00:00+00:00",
+  "depth": 3,
+  "recency_days": 30,
+  "item_count": 3,
+  "status": "complete"
+}

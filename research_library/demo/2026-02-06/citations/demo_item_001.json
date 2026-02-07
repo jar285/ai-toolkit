@@ -1,0 +1,15 @@
+{
+  "citation_id": "cite_demo_001",
+  "item_id": "demo_item_001",
+  "title": "Python 3.13 What's New \u2014 Official Documentation",
+  "url": "https://docs.python.org/3.13/whatsnew/3.13.html",
+  "anchors": [
+    {
+      "anchor_id": "anch_001a",
+      "text": "Python 3.13 introduces a new interactive interpreter based on PyPy, experimental support for free-threaded CPython (PEP 703), and a preliminary JIT compiler.",
+      "section": "Overview",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-06T12:00:00+00:00"
+}

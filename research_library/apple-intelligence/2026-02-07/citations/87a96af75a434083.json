@@ -1,0 +1,15 @@
+{
+  "citation_id": "eb42b1d39665",
+  "item_id": "87a96af75a434083",
+  "title": "On-Device LLMs: State of the Union, 2026 - Vikas Chandra",
+  "url": "https://v-chandra.github.io/on-device-llms/",
+  "anchors": [
+    {
+      "anchor_id": "f5092e7224ee",
+      "text": "Jan 24, 2026 · The Qwen3-30B-A3B MoE model (activating only 3B parameters) outperforms QwQ-32B despite 10x fewer active parameters. MobileLLM-R1 and MobileLLM- ...",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:12:12.562418Z"
+}

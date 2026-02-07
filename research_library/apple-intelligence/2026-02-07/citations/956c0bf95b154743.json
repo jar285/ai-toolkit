@@ -1,0 +1,15 @@
+{
+  "citation_id": "099463a7b073",
+  "item_id": "956c0bf95b154743",
+  "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+  "url": "https://fredhohman.com/papers/afm-2025",
+  "anchors": [
+    {
+      "anchor_id": "8e9443b26fd9",
+      "text": "Both models are trained on large-scale multilingual and multimodal datasets sourced via responsible web crawling, licensed corpora, and high-quality synthetic data, then further refined with supervised fine-tuning and reinforcement learning on a new asynchronous platform.",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:11:15.805856Z"
+}

@@ -1,0 +1,15 @@
+{
+  "citation_id": "cite_demo_002",
+  "item_id": "demo_item_002",
+  "title": "Free-Threaded Python \u2014 PEP 703 Implementation Status",
+  "url": "https://peps.python.org/pep-0703/",
+  "anchors": [
+    {
+      "anchor_id": "anch_002a",
+      "text": "PEP 703 proposes making the Global Interpreter Lock (GIL) optional in CPython.",
+      "section": "Abstract",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-06T12:01:00+00:00"
+}

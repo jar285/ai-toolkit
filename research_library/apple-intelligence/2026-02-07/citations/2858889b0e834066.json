@@ -1,0 +1,15 @@
+{
+  "citation_id": "9e9ab78218b3",
+  "item_id": "2858889b0e834066",
+  "title": "Apple WWDC24 3-minute summary, is this what happens with the 3B model? - Allganize",
+  "url": "https://www.allganize.ai/en/blog/apple-wwdc24-3-minute-summary-is-this-what-happens-with-the-3b-model",
+  "anchors": [
+    {
+      "anchor_id": "ca3d32cb4159",
+      "text": "The on-device AI model focuses on specialized tasks with a compact foundation, while the cloud AI handles more complex tasks on Apple Silicon servers. This dual ...",
+      "section": "",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-07T01:12:06.866744Z"
+}

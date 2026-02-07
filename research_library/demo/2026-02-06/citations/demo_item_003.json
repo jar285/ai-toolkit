@@ -1,0 +1,15 @@
+{
+  "citation_id": "cite_demo_003",
+  "item_id": "demo_item_003",
+  "title": "Python JIT Compiler \u2014 Experimental Copy-and-Patch JIT",
+  "url": "https://docs.python.org/3.13/whatsnew/3.13.html#a-preliminary-jit-compiler",
+  "anchors": [
+    {
+      "anchor_id": "anch_003a",
+      "text": "Python 3.13 includes an experimental JIT compiler using a copy-and-patch technique.",
+      "section": "JIT Compiler",
+      "page_or_position": ""
+    }
+  ],
+  "access_date": "2026-02-06T12:02:00+00:00"
+}
